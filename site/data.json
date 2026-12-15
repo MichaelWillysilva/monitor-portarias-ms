@@ -1,4 +1,232 @@
 {
-  "updated_at": null,
-  "records": []
+  "updated_at": "2026-12-15T13:41:57+00:00",
+  "records": [
+    {
+      "source": "Ministério da Saúde — gov.br",
+      "agency": "Ministério da Saúde",
+      "number": "Não identificado",
+      "date": "Não identificada",
+      "title": "Agência Saúde",
+      "ementa": "Agência Saúde",
+      "type": "outros",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia",
+        "Vigilância epidemiológica e imunização",
+        "Gestão municipal do SUS"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Agência Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/agencia-saude"
+    },
+    {
+      "source": "Ministério da Saúde — gov.br",
+      "agency": "Ministério da Saúde",
+      "number": "Não identificado",
+      "date": "Não identificada",
+      "title": "Distrito Federal",
+      "ementa": "Distrito Federal",
+      "type": "repasse",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia",
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Distrito Federal",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/distrito-federal"
+    },
+    {
+      "source": "Ministério da Saúde — gov.br",
+      "agency": "Ministério da Saúde",
+      "number": "Não identificado",
+      "date": "Não identificada",
+      "title": "Maranhão",
+      "ementa": "Maranhão",
+      "type": "repasse",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia",
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Maranhão",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/maranhao"
+    },
+    {
+      "source": "Ministério da Saúde — gov.br",
+      "agency": "Ministério da Saúde",
+      "number": "Não identificado",
+      "date": "Não identificada",
+      "title": "Minas Gerais",
+      "ementa": "Minas Gerais",
+      "type": "repasse",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia",
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Minas Gerais",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/minas-gerais"
+    },
+    {
+      "source": "Ministério da Saúde — gov.br",
+      "agency": "Ministério da Saúde",
+      "number": "Não identificado",
+      "date": "Não identificada",
+      "title": "Rio de Janeiro",
+      "ementa": "Rio de Janeiro",
+      "type": "repasse",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia",
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Rio de Janeiro",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/rio-de-janeiro"
+    },
+    {
+      "source": "Ministério da Saúde — gov.br",
+      "agency": "Ministério da Saúde",
+      "number": "Não identificado",
+      "date": "Não identificada",
+      "title": "Rio Grande do Norte",
+      "ementa": "Rio Grande do Norte",
+      "type": "repasse",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia",
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Rio Grande do Norte",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/rio-grande-do-norte"
+    },
+    {
+      "source": "Ministério da Saúde — gov.br",
+      "agency": "Ministério da Saúde",
+      "number": "Não identificado",
+      "date": "Não identificada",
+      "title": "Santa Catarina",
+      "ementa": "Santa Catarina",
+      "type": "repasse",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia",
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Santa Catarina",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/santa-catarina"
+    },
+    {
+      "source": "Ministério da Saúde — gov.br",
+      "agency": "Ministério da Saúde",
+      "number": "Não identificado",
+      "date": "Não identificada",
+      "title": "São Paulo",
+      "ementa": "São Paulo",
+      "type": "repasse",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia",
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "R$ 40,75",
+      "deadline": "",
+      "snippet": "São Paulo",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/sao-paulo"
+    },
+    {
+      "source": "Ministério da Saúde — gov.br",
+      "agency": "Ministério da Saúde",
+      "number": "Não identificado",
+      "date": "Não identificada",
+      "title": "Tocantins",
+      "ementa": "Tocantins",
+      "type": "repasse",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia",
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Tocantins",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/tocantins"
+    },
+    {
+      "source": "Ministério da Saúde — gov.br",
+      "agency": "Ministério da Saúde",
+      "number": "6.286",
+      "date": "Não identificada",
+      "title": "Perguntas Frequentes (FAQ)",
+      "ementa": "Perguntas Frequentes (FAQ)",
+      "type": "incentivo",
+      "theme": [
+        "Vigilância sanitária",
+        "Serviços de saúde",
+        "Medicamentos e farmácia",
+        "Alimentos",
+        "Dispositivos e produtos para saúde",
+        "Vigilância epidemiológica e imunização",
+        "Gestão municipal do SUS"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios",
+        "secretarias municipais",
+        "Contagem"
+      ],
+      "value": "R$ 12.386,50",
+      "deadline": "2024-07-31",
+      "snippet": "Perguntas Frequentes (FAQ)",
+      "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/faq"
+    }
+  ]
 }
