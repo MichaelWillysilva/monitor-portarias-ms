@@ -111,7 +111,7 @@ class Database:
     def pending_notifications(self) -> list[tuple[str, dict]]:
         rows = self.connection.execute(
             "SELECT document_key, match_json FROM portarias "
-            "WHERE matched = 1 AND email_sent = 0"
+            "WHERE matched = 1 AND email_sent = 0 AND relevance IN ('alta', 'média')"
         ).fetchall()
         return [(row[0], json.loads(row[1])) for row in rows if row[1]]
 
