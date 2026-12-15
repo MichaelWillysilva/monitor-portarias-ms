@@ -15,7 +15,7 @@ from db import Database
 from filtros import classify_document
 from fontes import SOURCES
 from relatorio import write_report
-from notificar import send_notification
+from notificar import is_email_relevant, send_notification
 from site_data import write_site_data
 
 ROOT = Path(__file__).resolve().parent
@@ -177,7 +177,7 @@ def run() -> int:
                             text_hash=text_hash,
                             match=match_data,
                             email_pending=bool(
-                                match_data
+                                is_email_relevant(match_data)
                                 and (
                                     config.get("email", {}).get("enabled", False)
                                     or env_enabled("EMAIL_ENABLED")
