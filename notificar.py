@@ -8,6 +8,10 @@ from email.message import EmailMessage
 logger = logging.getLogger(__name__)
 
 
+def is_email_relevant(match: dict | None) -> bool:
+    return match is not None and match.get("relevance") in {"alta", "média"}
+
+
 def send_notification(matches: list[dict], settings: dict) -> None:
     host = os.getenv("SMTP_HOST", settings.get("smtp_host", ""))
     port = int(os.getenv("SMTP_PORT") or settings.get("smtp_port", 587))
